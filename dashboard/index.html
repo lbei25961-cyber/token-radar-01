@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="radar.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"></div>
+      <div>
+        <h1>Token Radar</h1>
+        <p class="tag">Protocols that record no token yet, ranked by what a token would be worth if their record stayed as it is — and how to farm each one before it launches.</p>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<section class="model wrap" id="model"></section>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button id="tab-board" class="tab on" type="button">Pre-token board</button>
+    <button id="tab-live" class="tab" type="button">Already trading</button>
+  </div>
+
+  <div class="controls" id="controls">
+    <input id="q" type="search" placeholder="Search protocols…" aria-label="Search protocols">
+    <select id="chain" aria-label="Filter by chain"></select>
+    <select id="cat" aria-label="Filter by category"></select>
+    <label class="check"><input id="watch" type="checkbox"> Watchlist only</label>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div id="table-host"></div>
+  <p class="fine" id="source-line"></p>
+</main>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Protocol detail"></aside>
+
+<script src="../data.js"></script>
+<script src="radar.js"></script>
+</body>
+</html>
